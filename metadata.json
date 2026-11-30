@@ -1,0 +1,6 @@
+{
+  "name": "FolhaPress CMS",
+  "description": "CMS editorial leve pronto para hospedagem no Netlify, com login independente e autenticação via Netlify Identity integrada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
